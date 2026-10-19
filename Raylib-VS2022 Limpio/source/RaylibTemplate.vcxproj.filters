@@ -19,4 +19,14 @@
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
+  <ItemGroup>
+    <None Include="glow.fs" />
+    <None Include="tinte.fs" />
+    <None Include="fondo.fs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="resources\avion.png">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
 </Project>
